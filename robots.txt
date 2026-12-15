@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
 
-# Projeto de desenvolvimento. Revise antes de publicar e, somente então,
-# substitua por regras públicas e informe o sitemap definitivo.
+Sitemap: https://imigraeuropa.com.br/sitemap.xml
