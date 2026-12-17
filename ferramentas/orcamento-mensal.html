@@ -19,7 +19,7 @@
 </script>
 <script src="../assets/js/site.js" defer>
 </script>
-<script src="../assets/js/calculators.js" defer>
+<script src="../assets/js/calculators.js?v=20261217-1" defer>
 </script>
 <meta name="theme-color" content="#064f8c">
 <meta name="author" content="ImigraEuropa">
@@ -120,6 +120,9 @@
   ]
 }
 </script>
+<style id="calculator-results-style">
+.calculator-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}.calculator-result-card{min-width:0;padding:1.1rem;border:1px solid var(--line,#d5e0e9);border-radius:var(--radius,12px);background:var(--surface,#fff)}.calculator-result-card h3{margin:0 0 .8rem}.calculator-result-card dl{margin:0}.calculator-result-card dt{color:var(--muted,#526577);font-size:.95rem;margin-top:.7rem}.calculator-result-card dd{margin:.15rem 0 0;font-weight:800;font-size:clamp(1.05rem,2.1vw,1.4rem);overflow-wrap:anywhere}.calculator-result-summary{font-weight:700;margin:1rem 0 0}.calculator-input-note{margin:1rem 0;color:var(--muted,#526577)}[data-result][data-state="stale"]{font-style:italic}@media(max-width:600px){.calculator-result-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body data-root="../">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -145,6 +148,7 @@
 </nav>
 <h1>Orçamento mensal</h1>
 <p class="lead">Preencha com os seus próprios valores. Campos vazios são considerados zero; vírgula e ponto são aceitos como separador decimal.</p>
+<p class="calculator-input-note" id="calculator-input-note">Informe os valores em euros. Exemplos: 1234,56 ou 1.234,56. Campos em branco valem zero.</p>
 <form data-calculator="budget" novalidate>
 <div class="form-grid">
 <div class="field">
@@ -201,7 +205,7 @@
 <button class="btn" type="submit">Calcular</button>
 <button class="btn btn-secondary" type="reset">Limpar</button>
 </div>
-<div class="result-box" data-result role="status" aria-live="polite">
+<div class="result-box" data-result role="status" aria-live="polite" aria-atomic="true">
 </div>
 </form>
 <section class="section">
