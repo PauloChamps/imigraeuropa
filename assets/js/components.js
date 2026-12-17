@@ -112,7 +112,7 @@
     /*
      * Cria um link para a página principal da categoria.
      */
-    if (item.url) {
+    if (item.url && item.url !== "portugal/documentacoes/index.html") {
       const overviewItem = createElement(
         "li",
         "menu-item menu-overview-item"
@@ -313,12 +313,6 @@
       "sidebar-top"
     );
 
-    const sidebarTitle = createElement(
-      "strong",
-      "",
-      "Explorar"
-    );
-
     const closeButton = createElement(
       "button",
       "sidebar-close",
@@ -332,7 +326,7 @@
       "Fechar menu principal"
     );
 
-    sidebarTop.append(sidebarTitle, closeButton);
+    sidebarTop.append(closeButton);
     host.append(sidebarTop);
 
     /*
@@ -386,7 +380,7 @@
         return normalizedChild.url === country.url;
       });
 
-      if (!hasCountryOverview && country.url) {
+      if (!hasCountryOverview && country.url && country.label !== "Portugal") {
         const overviewItem = createElement(
           "li",
           "menu-item menu-overview-item"
@@ -674,7 +668,26 @@
   /**
    * Inicialização dos componentes compartilhados.
    */
+  function renderPageIntro() {
+    const heading = document.querySelector("main h1");
+    if (!heading || heading.closest(".hero")) return;
+    const parent = heading.parentElement;
+    if (parent.matches(".pt-hero, .country-intro")) {
+      parent.classList.add("hero");
+      return;
+    }
+    const previous = heading.previousElementSibling;
+    const lead = heading.nextElementSibling;
+    const eyebrow = previous && previous.matches(".eyebrow, .pt-eyebrow") ? previous : null;
+    const header = createElement("header", "hero ie-page-hero");
+    parent.insertBefore(header, eyebrow || heading);
+    if (eyebrow) header.append(eyebrow);
+    header.append(heading);
+    if (lead && lead.matches("p.lead, p.pt-lead")) header.append(lead);
+  }
+
   function initializeComponents() {
+    renderPageIntro();
     renderHeader();
     renderSidebar();
     renderFooter();
