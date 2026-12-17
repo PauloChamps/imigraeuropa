@@ -3,7 +3,7 @@
    HOME — MAIS COR E HIERARQUIA VISUAL
    ========================================================= */
 
-.home-page {
+body[data-root] {
   background:
     radial-gradient(
       circle at 85% 12%,
@@ -18,7 +18,7 @@
 }
 
 /* Área principal da Home */
-.home-page .main-content {
+body[data-root] .main-content {
   background:
     linear-gradient(
       135deg,
@@ -28,7 +28,7 @@
 }
 
 /* Apresentação principal */
-.home-page .hero {
+body[data-root] .hero {
   position: relative;
   padding: clamp(2rem, 5vw, 4rem);
   overflow: hidden;
@@ -43,7 +43,7 @@
 }
 
 /* Faixa decorativa no hero */
-.home-page .hero::before {
+body[data-root] .hero::before {
   content: "";
   position: absolute;
   top: 0;
@@ -59,7 +59,7 @@
 }
 
 /* Círculo decorativo */
-.home-page .hero::after {
+body[data-root] .hero::after {
   content: "";
   position: absolute;
   right: -6rem;
@@ -71,17 +71,17 @@
   pointer-events: none;
 }
 
-.home-page .hero > * {
+body[data-root] .hero > * {
   position: relative;
   z-index: 1;
 }
 
-.home-page .hero h1 {
+body[data-root] .hero h1 {
   color: var(--blue-950);
 }
 
 /* Pequenos títulos azuis */
-.home-page .eyebrow {
+body[data-root] .eyebrow {
   color: var(--blue-600);
   font-weight: 850;
   letter-spacing: 0.14em;
@@ -89,11 +89,11 @@
 }
 
 /* Países apresentados na Home */
-.home-page .country-strip {
+body[data-root] .country-strip {
   margin-top: 2rem;
 }
 
-.home-page .country-strip a {
+body[data-root] .country-strip a {
   position: relative;
   padding: 1rem;
   border: 0;
@@ -107,7 +107,7 @@
     box-shadow 0.18s ease;
 }
 
-.home-page .country-strip a::after {
+body[data-root] .country-strip a::after {
   content: "";
   position: absolute;
   right: 1rem;
@@ -118,13 +118,13 @@
   background: var(--yellow);
 }
 
-.home-page .country-strip a:hover {
+body[data-root] .country-strip a:hover {
   transform: translateY(-3px);
   background: var(--white);
   box-shadow: var(--shadow);
 }
 
-.home-page .country-strip small {
+body[data-root] .country-strip small {
   display: block;
   margin-top: 0.3rem;
   color: var(--muted);
@@ -133,13 +133,13 @@
 }
 
 /* Seções da Home */
-.home-page .section {
+body[data-root] .section {
   margin-top: 1rem;
   padding: 3.5rem 0;
 }
 
 /* Cards com um pouco mais de vida */
-.home-page .card {
+body[data-root] .card {
   position: relative;
   overflow: hidden;
   border-color: transparent;
@@ -155,7 +155,7 @@
     box-shadow 0.18s ease;
 }
 
-.home-page .card::before {
+body[data-root] .card::before {
   content: "";
   position: absolute;
   top: 0;
@@ -170,38 +170,38 @@
     );
 }
 
-.home-page .card:hover {
+body[data-root] .card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 34px rgba(8, 43, 76, 0.13);
 }
 
-.home-page .card h3 {
+body[data-root] .card h3 {
   color: var(--blue-950);
 }
 
-.home-page .card a:not(.btn) {
+body[data-root] .card a:not(.btn) {
   display: inline-flex;
   margin-top: 0.4rem;
   color: var(--blue-800);
   font-weight: 800;
 }
 
-.home-page .card a:not(.btn)::after {
+body[data-root] .card a:not(.btn)::after {
   content: " →";
   margin-left: 0.3rem;
 }
 
 /* Botões */
-.home-page .btn {
+body[data-root] .btn {
   box-shadow: 0 8px 20px rgba(11, 79, 131, 0.18);
 }
 
-.home-page .btn-secondary {
+body[data-root] .btn-secondary {
   box-shadow: none;
 }
 
 /* Fontes oficiais */
-.home-page .source-list {
+body[data-root] .source-list {
   padding: 1.4rem 1.4rem 1.4rem 2.8rem;
   border-left: 0.3rem solid var(--yellow);
   border-radius: 0 1rem 1rem 0;
@@ -353,7 +353,7 @@
    ========================================================= */
 
 @media (max-width: 800px) {
-  .home-page .main-content {
+  body[data-root] .main-content {
     background:
       linear-gradient(
         180deg,
@@ -362,7 +362,7 @@
       );
   }
 
-  .home-page .hero {
+  body[data-root] .hero {
     padding: 2rem 1.4rem;
     border-radius: 0 0 2rem 0;
   }
@@ -374,15 +374,15 @@
 }
 
 @media (max-width: 540px) {
-  .home-page .hero {
+  body[data-root] .hero {
     padding: 1.7rem 1.2rem;
   }
 
-  .home-page .country-strip a {
+  body[data-root] .country-strip a {
     padding: 0.9rem 1rem;
   }
 
-  .home-page .section {
+  body[data-root] .section {
     padding: 2.5rem 0;
   }
 }
@@ -393,7 +393,7 @@
    CONTORNO DOS CARDS DA HOME
    ========================================================= */
 
-.home-page .card {
+body[data-root] .card {
   border: 1.5px solid #bdd6e5;
   background: linear-gradient(
     145deg,
@@ -406,7 +406,7 @@
 }
 
 /* Contorno mais destacado ao passar o mouse */
-.home-page .card:hover {
+body[data-root] .card:hover {
   border-color: var(--blue-600);
   box-shadow:
     0 14px 30px rgba(8, 43, 76, 0.15),
@@ -414,7 +414,7 @@
 }
 
 /* Mantém a faixa colorida na parte superior */
-.home-page .card::before {
+body[data-root] .card::before {
   height: 0.3rem;
   background: linear-gradient(
     90deg,
@@ -425,14 +425,31 @@
 }
 
 /* Melhora a separação do conteúdo interno */
-.home-page .card h3 {
+body[data-root] .card h3 {
   margin-bottom: 0.8rem;
 }
 
-.home-page .card p {
+body[data-root] .card p {
   color: var(--ink);
 }
 
-.home-page .card a:not(.btn) {
+body[data-root] .card a:not(.btn) {
   margin-top: 0.7rem;
+}
+/* Menu sem título visual; mantém o fechamento acessível no celular. */
+.sidebar-top { display: none; }
+@media (max-width: 800px) {
+  .sidebar-top { display: flex; justify-content: flex-end; margin-bottom: .75rem; }
+}
+/* Mesma apresentação da Home, com títulos e links longos adaptáveis. */
+body[data-root] .hero, body[data-root] .card { min-width: 0; }
+body[data-root] .hero h1 { overflow-wrap: anywhere; }
+body[data-root] .card a:not(.btn) { max-width: 100%; overflow-wrap: anywhere; }
+body[data-root] .ie-page-hero { margin-bottom: 2rem; }
+body[data-root] .country-strip a[aria-disabled="true"]:hover {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-root] .card, body[data-root] .country-strip a, body[data-root] .btn { transition: none; }
+  body[data-root] .card:hover, body[data-root] .country-strip a:hover { transform: none; }
 }
