@@ -112,7 +112,7 @@
     /*
      * Cria um link para a página principal da categoria.
      */
-    if (item.url && !item.url.startsWith("portugal/")) {
+    if (item.url) {
       const overviewItem = createElement(
         "li",
         "menu-item menu-overview-item"
@@ -205,9 +205,13 @@
     siteData.countries.forEach(function (country) {
       const listItem = createElement("li");
 
-      listItem.append(
-        createLink(country.label, country.url)
-      );
+      if (country.url) {
+        listItem.append(createLink(country.label, country.url));
+      } else {
+        const label = createElement("span", "menu-label", country.label);
+        label.setAttribute("aria-disabled", "true");
+        listItem.append(label);
+      }
 
       countryList.append(listItem);
     });
@@ -382,7 +386,7 @@
         return normalizedChild.url === country.url;
       });
 
-      if (country.label !== "Portugal" && country.label !== "Espanha" && !hasCountryOverview && country.url) {
+      if (!hasCountryOverview && country.url) {
         const overviewItem = createElement(
           "li",
           "menu-item menu-overview-item"
