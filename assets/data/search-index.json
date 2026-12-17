@@ -12,6 +12,18 @@
     "status": "published"
   },
   {
+    "title": "Ferramentas de planejamento",
+    "description": "Ferramenta de ferramentas com valores informados pelo visitante.",
+    "url": "ferramentas.html",
+    "country": "",
+    "category": "Ferramentas",
+    "keywords": [
+      "Ferramentas",
+      "ferramentas"
+    ],
+    "status": "published"
+  },
+  {
     "title": "Comparador de propostas de emprego",
     "description": "Compare duas propostas de emprego pelos rendimentos líquidos e despesas mensais que você informar, sem estimar impostos ou salários.",
     "url": "ferramentas/comparar-empregos.html",
@@ -68,18 +80,6 @@
     "keywords": [
       "Ferramentas",
       "reserva mudanca"
-    ],
-    "status": "published"
-  },
-  {
-    "title": "Ferramentas de planejamento",
-    "description": "Ferramenta de ferramentas com valores informados pelo visitante.",
-    "url": "ferramentas.html",
-    "country": "",
-    "category": "Ferramentas",
-    "keywords": [
-      "Ferramentas",
-      "ferramentas"
     ],
     "status": "published"
   },
@@ -2743,6 +2743,19 @@
       "Moradia",
       "Portugal",
       "imobiliarias sites para alugar casa portugal"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Imóvel mobilado ou não mobilado em Portugal: qual escolher?",
+    "description": "Compare imóveis mobilados e não mobilados em Portugal: custos, inventário, equipamentos, conservação, mudança, flexibilidade e contrato de arrendamento.",
+    "url": "portugal/moradia/imoveis-mobiliados-ou-nao-portugal/index.html",
+    "country": "Portugal",
+    "category": "Moradia",
+    "keywords": [
+      "Moradia",
+      "Portugal",
+      "imoveis mobilados mobiliados vazios"
     ],
     "status": "published"
   },
