@@ -1832,6 +1832,7 @@ window.IMIGRA_EUROPA = {
     ["Sobre", "sobre.html"],
     ["Contato", "contato.html"],
     ["Política de privacidade", "politica-de-privacidade.html"],
+    ["Notícias de Portugal", "news/portugal/index.html"],
     ["Ferramentas", "ferramentas.html"],
     ["Vagas", "portugal/trabalho/trabalhar-na-europa-oportunidades-de-emprego.html/index.html"]
   ],

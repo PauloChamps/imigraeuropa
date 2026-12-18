@@ -3472,5 +3472,133 @@
       "sobre"
     ],
     "status": "published"
+  },
+  {
+    "title": "Notícias de Portugal",
+    "description": "Leia as notícias de Portugal publicadas no ImigraEuropa, com fontes, datas e contexto sobre imigração, trabalho, família, transportes e educação.",
+    "url": "news/portugal/index.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "atualidade",
+      "imigração",
+      "trabalho",
+      "família"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Portugal publica novo plano para imigrantes: residência digital e AIMA ONE entre as medidas",
+    "description": "Plano publicado em 18/12/2026 prevê título de residência digital e portal AIMA ONE. Entenda as medidas anunciadas e o que ainda depende de implementação.",
+    "url": "news/portugal/plano-integracao-imigrantes-residencia-digital.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Documentação e imigração",
+      "plano integracao imigrantes residencia digital"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Greve na CP: 18 de dezembro tem serviços mínimos apenas nos urbanos",
+    "description": "CP alerta para greve em 18/12/2026: serviços mínimos nos urbanos de Lisboa, Porto e Coimbra. Consulte o aviso e as condições de troca e reembolso.",
+    "url": "news/portugal/cp-greve-dezembro-2026-servicos-minimos.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Transportes",
+      "cp greve dezembro 2026 servicos minimos"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Operação de Natal começa em 18 de dezembro com fiscalização reforçada nas estradas",
+    "description": "Operação rodoviária de Natal decorre de 18/12/2026 a 03/01/2027. Fiscalização reforçada incide sobre velocidade, álcool e uso do telemóvel.",
+    "url": "news/portugal/operacao-natal-ano-novo-estradas-2026.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Mobilidade e segurança",
+      "operacao natal ano novo estradas 2026"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Abono de família terá prestação extra: diploma recebeu promulgação presidencial",
+    "description": "Presidente promulgou em 17/12 o suplemento extraordinário do abono de família. Governo anunciou uma prestação adicional até ao final de dezembro.",
+    "url": "news/portugal/abono-familia-suplemento-extraordinario-dezembro-2026.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Família e finanças",
+      "abono familia suplemento extraordinario dezembro 2026"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Governo aprova salário mínimo de 970 euros para 2027",
+    "description": "Governo aprovou em 16/12 o diploma do salário mínimo de 970 euros para 2027. Aumento previsto é de 50 euros por mês a partir de janeiro.",
+    "url": "news/portugal/salario-minimo-970-euros-2027-aprovacao.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Trabalho e rendimentos",
+      "salario minimo 970 euros 2027 aprovacao"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Habitação pública: Governo aprova continuidade do financiamento até 2030",
+    "description": "Conselho de Ministros aprovou continuidade de financiamento da habitação pública até 2030, permitindo prosseguir até 12 mil soluções habitacionais.",
+    "url": "news/portugal/habitacao-publica-financiamento-2030.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Moradia",
+      "habitacao publica financiamento 2030"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Carteira Europeia de Identidade Digital: Governo aprova enquadramento para a app gov.pt",
+    "description": "Governo aprovou em 16/12 o enquadramento da Carteira Europeia de Identidade Digital na app gov.pt e a modernização da Chave Móvel Digital.",
+    "url": "news/portugal/carteira-identidade-digital-app-gov.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Documentos e serviços digitais",
+      "carteira identidade digital app gov"
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Portugal propõe ensino primário de seis anos e novos percursos no secundário",
+    "description": "Proposta de reforma escolar prevê primário de seis anos e maior escolha de disciplinas. Consulta pública e pilotos antecedem uma eventual implementação.",
+    "url": "news/portugal/reforma-escolaridade-obrigatoria-proposta-2026.html",
+    "country": "Portugal",
+    "category": "Notícias",
+    "keywords": [
+      "notícias",
+      "Portugal",
+      "Educação",
+      "reforma escolaridade obrigatoria proposta 2026"
+    ],
+    "status": "published"
   }
 ]
