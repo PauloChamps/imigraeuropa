@@ -1342,774 +1342,647 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Brasileiros precisam de visto?",
             "url": "espanha/antes-de-imigrar/brasileiros-precisam-de-visto/index.html",
-            "children": [],
-            "plannedUrl": "espanha/antes-de-imigrar/brasileiros-precisam-de-visto/index.html"
+            "children": []
           },
           {
             "label": "Entrada como turista",
             "url": "espanha/antes-de-imigrar/entrar-como-turista/index.html",
-            "children": [],
-            "plannedUrl": "espanha/antes-de-imigrar/entrar-como-turista/index.html"
+            "children": []
           },
           {
             "label": "Documentos antes da viagem",
             "url": "espanha/antes-de-imigrar/documentos-antes-da-viagem/index.html",
-            "children": [],
-            "plannedUrl": "espanha/antes-de-imigrar/documentos-antes-da-viagem/index.html"
+            "children": []
           },
           {
             "label": "Planeamento financeiro",
             "url": "espanha/antes-de-imigrar/planejamento-financeiro/index.html",
-            "children": [],
-            "plannedUrl": "espanha/antes-de-imigrar/planejamento-financeiro/index.html"
+            "children": []
           },
           {
             "label": "Como escolher uma cidade",
             "url": "espanha/antes-de-imigrar/escolher-cidade/index.html",
-            "children": [],
-            "plannedUrl": "espanha/antes-de-imigrar/escolher-cidade/index.html"
+            "children": []
           },
           {
             "label": "Quanto dinheiro levar para a Espanha",
             "url": "espanha/antes-de-imigrar/quanto-dinheiro-levar-para-espanha/index.html",
-            "plannedUrl": "espanha/antes-de-imigrar/quanto-dinheiro-levar-para-espanha/index.html",
             "children": []
           },
           {
             "label": "Morar legalmente na Espanha",
             "url": "espanha/antes-de-imigrar/morar-na-espanha-legalmente/index.html",
-            "plannedUrl": "espanha/antes-de-imigrar/morar-na-espanha-legalmente/index.html",
             "children": []
           },
           {
             "label": "Custo da mudança Brasil–Espanha",
             "url": "espanha/antes-de-imigrar/custo-da-mudanca-brasil-espanha/index.html",
-            "plannedUrl": "espanha/antes-de-imigrar/custo-da-mudanca-brasil-espanha/index.html",
             "children": []
           },
           {
             "label": "Levar animais para a Espanha",
             "url": "espanha/antes-de-imigrar/levar-animais-para-espanha/index.html",
-            "plannedUrl": "espanha/antes-de-imigrar/levar-animais-para-espanha/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/antes-de-imigrar/index.html"
+        ]
       },
       {
         "label": "Vistos",
-        "url": "",
+        "url": "espanha/vistos/index.html",
         "children": [
           {
             "label": "Visto de trabalho",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/visto-de-trabalho/index.html"
+            "url": "espanha/vistos/visto-de-trabalho/index.html",
+            "children": []
           },
           {
             "label": "Visto de estudo",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/visto-de-estudo/index.html"
+            "url": "espanha/vistos/visto-de-estudo/index.html",
+            "children": []
           },
           {
             "label": "Visto para nómadas digitais",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/nomade-digital/index.html"
+            "url": "espanha/vistos/nomade-digital/index.html",
+            "children": []
           },
           {
             "label": "Reagrupamento familiar",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/reagrupamento-familiar/index.html"
+            "url": "espanha/vistos/reagrupamento-familiar/index.html",
+            "children": []
           },
           {
             "label": "Familiar de espanhol ou cidadão europeu",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/familiar-de-espanhol-ou-cidadao-europeu/index.html"
+            "url": "espanha/vistos/familiar-de-espanhol-ou-cidadao-europeu/index.html",
+            "children": []
           },
           {
             "label": "Residência não lucrativa",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/residencia-nao-lucrativa/index.html"
+            "url": "espanha/vistos/residencia-nao-lucrativa/index.html",
+            "children": []
           },
           {
             "label": "Trabalho por conta própria",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/trabalho-por-conta-propria/index.html"
+            "url": "espanha/vistos/trabalho-por-conta-propria/index.html",
+            "children": []
           },
           {
             "label": "Profissional altamente qualificado",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/profissional-altamente-qualificado/index.html"
+            "url": "espanha/vistos/profissional-altamente-qualificado/index.html",
+            "children": []
           },
           {
             "label": "Visto para empreendedores",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/empreendedor/index.html"
+            "url": "espanha/vistos/empreendedor/index.html",
+            "children": []
           },
           {
             "label": "Visto para investigadores",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/vistos/investigador/index.html"
+            "url": "espanha/vistos/investigador/index.html",
+            "children": []
           }
-        ],
-        "plannedUrl": "espanha/vistos/index.html"
+        ]
       },
       {
         "label": "Documentação",
-        "url": "",
+        "url": "espanha/documentacao/index.html",
         "children": [
           {
             "label": "Como solicitar o NIE",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/como-solicitar-nie/index.html"
+            "url": "espanha/documentacao/como-solicitar-nie/index.html",
+            "children": []
           },
           {
             "label": "Como solicitar a TIE",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/como-solicitar-tie/index.html"
+            "url": "espanha/documentacao/como-solicitar-tie/index.html",
+            "children": []
           },
           {
             "label": "Diferença entre NIE e TIE",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/diferenca-entre-nie-e-tie/index.html"
+            "url": "espanha/documentacao/diferenca-entre-nie-e-tie/index.html",
+            "children": []
           },
           {
             "label": "Empadronamiento: como fazer",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/empadronamiento/index.html"
+            "url": "espanha/documentacao/empadronamiento/index.html",
+            "children": []
           },
           {
             "label": "Número da Segurança Social",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/numero-seguranca-social/index.html"
+            "url": "espanha/documentacao/numero-seguranca-social/index.html",
+            "children": []
           },
           {
             "label": "Certificado digital e Cl@ve",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/certificado-digital-e-clave/index.html"
+            "url": "espanha/documentacao/certificado-digital-e-clave/index.html",
+            "children": []
           },
           {
             "label": "Abrir conta bancária",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/conta-bancaria/index.html"
+            "url": "espanha/documentacao/conta-bancaria/index.html",
+            "children": []
           },
           {
             "label": "Trocar a carta de condução",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/trocar-carteira-de-motorista/index.html"
+            "url": "espanha/documentacao/trocar-carteira-de-motorista/index.html",
+            "children": []
           },
           {
             "label": "Apostila e tradução juramentada",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/apostila-e-traducao-juramentada/index.html"
+            "url": "espanha/documentacao/apostila-e-traducao-juramentada/index.html",
+            "children": []
           },
           {
             "label": "Checklist dos primeiros documentos",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/checklist-primeiros-documentos/index.html"
+            "url": "espanha/documentacao/checklist-primeiros-documentos/index.html",
+            "children": []
           },
           {
             "label": "Como obter o NIE no Brasil",
-            "url": "",
-            "plannedUrl": "espanha/documentacao/como-obter-nie-no-brasil/index.html",
+            "url": "espanha/documentacao/como-obter-nie-no-brasil/index.html",
             "children": []
           },
           {
             "label": "Antecedentes criminais Brasil–Espanha",
-            "url": "",
-            "plannedUrl": "espanha/documentacao/antecedentes-criminais-brasil-espanha/index.html",
+            "url": "espanha/documentacao/antecedentes-criminais-brasil-espanha/index.html",
             "children": []
           },
           {
             "label": "Taxas e agendamentos na Extranjería",
-            "url": "",
-            "plannedUrl": "espanha/documentacao/taxas-e-agendamentos-extranjeria/index.html",
+            "url": "espanha/documentacao/taxas-e-agendamentos-extranjeria/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/documentacao/index.html"
+        ]
       },
       {
         "label": "Residência",
-        "url": "",
+        "url": "espanha/residencia/index.html",
         "children": [
           {
             "label": "Autorização de residência",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/autorizacao-de-residencia/index.html"
+            "url": "espanha/residencia/autorizacao-de-residencia/index.html",
+            "children": []
           },
           {
             "label": "Renovar a residência",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/renovar-residencia/index.html"
+            "url": "espanha/residencia/renovar-residencia/index.html",
+            "children": []
           },
           {
             "label": "Residência de longa duração",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/residencia-de-longa-duracao/index.html"
+            "url": "espanha/residencia/residencia-de-longa-duracao/index.html",
+            "children": []
           },
           {
             "label": "Modificar o tipo de residência",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/modificar-tipo-de-residencia/index.html"
+            "url": "espanha/residencia/modificar-tipo-de-residencia/index.html",
+            "children": []
           },
           {
             "label": "Arraigo social",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/arraigo-social/index.html"
+            "url": "espanha/residencia/arraigo-social/index.html",
+            "children": []
           },
           {
             "label": "Arraigo sociolaboral",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/arraigo-sociolaboral/index.html"
+            "url": "espanha/residencia/arraigo-sociolaboral/index.html",
+            "children": []
           },
           {
             "label": "Arraigo socioformativo",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/arraigo-socioformativo/index.html"
+            "url": "espanha/residencia/arraigo-socioformativo/index.html",
+            "children": []
           },
           {
             "label": "Arraigo familiar",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/arraigo-familiar/index.html"
+            "url": "espanha/residencia/arraigo-familiar/index.html",
+            "children": []
           },
           {
             "label": "Arraigo de segunda oportunidade",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/residencia/arraigo-segunda-oportunidade/index.html"
+            "url": "espanha/residencia/arraigo-segunda-oportunidade/index.html",
+            "children": []
           },
           {
             "label": "Residência para familiares de espanhóis",
-            "url": "",
-            "plannedUrl": "espanha/residencia/residencia-para-familiares-de-espanhois/index.html",
+            "url": "espanha/residencia/residencia-para-familiares-de-espanhois/index.html",
             "children": []
           },
           {
             "label": "Regularização de brasileiros na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/residencia/regularizacao-de-brasileiros-na-espanha/index.html",
+            "url": "espanha/residencia/regularizacao-de-brasileiros-na-espanha/index.html",
             "children": []
           },
           {
             "label": "O que fazer se a residência for negada",
-            "url": "",
-            "plannedUrl": "espanha/residencia/o-que-fazer-se-residencia-for-negada/index.html",
+            "url": "espanha/residencia/o-que-fazer-se-residencia-for-negada/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/residencia/index.html"
+        ]
       },
       {
         "label": "Trabalho",
-        "url": "",
+        "url": "espanha/trabalho/index.html",
         "children": [
           {
             "label": "Como procurar emprego",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/como-procurar-emprego/index.html"
+            "url": "espanha/trabalho/como-procurar-emprego/index.html",
+            "children": []
           },
           {
             "label": "Sites de emprego",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/sites-de-emprego/index.html"
+            "url": "espanha/trabalho/sites-de-emprego/index.html",
+            "children": []
           },
           {
             "label": "Currículo na Espanha",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/curriculo-na-espanha/index.html"
+            "url": "espanha/trabalho/curriculo-na-espanha/index.html",
+            "children": []
           },
           {
             "label": "Contrato de trabalho",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/contrato-de-trabalho/index.html"
+            "url": "espanha/trabalho/contrato-de-trabalho/index.html",
+            "children": []
           },
           {
             "label": "Salário mínimo",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/salario-minimo/index.html"
+            "url": "espanha/trabalho/salario-minimo/index.html",
+            "children": []
           },
           {
             "label": "Número da Segurança Social",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/documentacao/numero-seguranca-social/index.html"
+            "url": "espanha/documentacao/numero-seguranca-social/index.html",
+            "children": []
           },
           {
             "label": "Trabalhar como autónomo",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/autonomo-na-espanha/index.html"
+            "url": "espanha/trabalho/autonomo-na-espanha/index.html",
+            "children": []
           },
           {
             "label": "Homologação profissional",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/homologacao-profissional/index.html"
+            "url": "espanha/trabalho/homologacao-profissional/index.html",
+            "children": []
           },
           {
             "label": "Direitos do trabalhador",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/trabalho/direitos-do-trabalhador/index.html"
+            "url": "espanha/trabalho/direitos-do-trabalhador/index.html",
+            "children": []
           },
           {
             "label": "Trabalhar sem nacionalidade europeia",
-            "url": "",
-            "plannedUrl": "espanha/trabalho/trabalhar-na-espanha-sem-nacionalidade-europeia/index.html",
+            "url": "espanha/trabalho/trabalhar-na-espanha-sem-nacionalidade-europeia/index.html",
             "children": []
           },
           {
             "label": "Profissões em alta na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/trabalho/profissoes-em-alta-na-espanha/index.html",
+            "url": "espanha/trabalho/profissoes-em-alta-na-espanha/index.html",
             "children": []
           },
           {
             "label": "Vagas de emprego na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/trabalho/vagas-de-emprego-na-espanha/index.html",
+            "url": "espanha/trabalho/vagas-de-emprego-na-espanha/index.html",
             "children": []
           },
           {
             "label": "Entrevista de emprego na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/trabalho/entrevista-de-emprego-na-espanha/index.html",
+            "url": "espanha/trabalho/entrevista-de-emprego-na-espanha/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/trabalho/index.html"
+        ]
       },
       {
         "label": "Moradia",
-        "url": "",
+        "url": "espanha/moradia/index.html",
         "children": [
           {
             "label": "Como alugar casa",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/moradia/como-alugar-casa/index.html"
+            "url": "espanha/moradia/como-alugar-casa/index.html",
+            "children": []
           },
           {
             "label": "Documentos para alugar",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/moradia/documentos-para-alugar/index.html"
+            "url": "espanha/moradia/documentos-para-alugar/index.html",
+            "children": []
           },
           {
             "label": "Contrato de arrendamento",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/moradia/contrato-de-aluguel/index.html"
+            "url": "espanha/moradia/contrato-de-aluguel/index.html",
+            "children": []
           },
           {
             "label": "Caução e garantias",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/moradia/caucao-e-garantias/index.html"
+            "url": "espanha/moradia/caucao-e-garantias/index.html",
+            "children": []
           },
           {
             "label": "Como evitar golpes",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/moradia/evitar-golpes/index.html"
+            "url": "espanha/moradia/evitar-golpes/index.html",
+            "children": []
           },
           {
             "label": "Melhores cidades para morar",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/moradia/melhores-cidades-para-morar/index.html"
+            "url": "espanha/moradia/melhores-cidades-para-morar/index.html",
+            "children": []
           },
           {
             "label": "Alugar casa sem contrato de trabalho",
-            "url": "",
-            "plannedUrl": "espanha/moradia/alugar-casa-sem-contrato-de-trabalho/index.html",
+            "url": "espanha/moradia/alugar-casa-sem-contrato-de-trabalho/index.html",
             "children": []
           },
           {
             "label": "Contas de água, luz, gás e internet",
-            "url": "",
-            "plannedUrl": "espanha/moradia/contas-de-agua-luz-gas-internet/index.html",
+            "url": "espanha/moradia/contas-de-agua-luz-gas-internet/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/moradia/index.html"
+        ]
       },
       {
         "label": "Saúde",
-        "url": "",
+        "url": "espanha/saude/index.html",
         "children": [
           {
             "label": "Como funciona a saúde pública",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/saude/como-funciona-saude-publica/index.html"
+            "url": "espanha/saude/como-funciona-saude-publica/index.html",
+            "children": []
           },
           {
             "label": "Cartão de saúde",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/saude/cartao-de-saude/index.html"
+            "url": "espanha/saude/cartao-de-saude/index.html",
+            "children": []
           },
           {
             "label": "Seguro de saúde para visto",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/saude/seguro-saude-para-visto/index.html"
+            "url": "espanha/saude/seguro-saude-para-visto/index.html",
+            "children": []
           },
           {
             "label": "Centro de saúde",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/saude/centro-de-saude/index.html"
+            "url": "espanha/saude/centro-de-saude/index.html",
+            "children": []
           },
           {
             "label": "Emergências médicas",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/saude/emergencias/index.html"
+            "url": "espanha/saude/emergencias/index.html",
+            "children": []
           },
           {
             "label": "Acesso à saúde sem residência",
-            "url": "",
-            "plannedUrl": "espanha/saude/acesso-saude-sem-residencia/index.html",
+            "url": "espanha/saude/acesso-saude-sem-residencia/index.html",
             "children": []
           },
           {
             "label": "Medicamentos e receitas na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/saude/medicamentos-e-receitas-na-espanha/index.html",
+            "url": "espanha/saude/medicamentos-e-receitas-na-espanha/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/saude/index.html"
+        ]
       },
       {
         "label": "Educação",
-        "url": "",
+        "url": "espanha/educacao/index.html",
         "children": [
           {
             "label": "Matricular os filhos na escola",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/educacao/matricular-filhos-na-escola/index.html"
+            "url": "espanha/educacao/matricular-filhos-na-escola/index.html",
+            "children": []
           },
           {
             "label": "Estudar numa universidade",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/educacao/estudar-em-universidade/index.html"
+            "url": "espanha/educacao/estudar-em-universidade/index.html",
+            "children": []
           },
           {
             "label": "Homologar estudos",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/educacao/homologar-estudos/index.html"
+            "url": "espanha/educacao/homologar-estudos/index.html",
+            "children": []
           },
           {
             "label": "Equivalência de diplomas",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/educacao/equivalencia-de-diploma/index.html"
+            "url": "espanha/educacao/equivalencia-de-diploma/index.html",
+            "children": []
           },
           {
             "label": "Bolsas de estudo",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/educacao/bolsas-de-estudo/index.html"
+            "url": "espanha/educacao/bolsas-de-estudo/index.html",
+            "children": []
           },
           {
             "label": "Creches e educação infantil",
-            "url": "",
-            "plannedUrl": "espanha/educacao/creches-e-educacao-infantil/index.html",
+            "url": "espanha/educacao/creches-e-educacao-infantil/index.html",
             "children": []
           },
           {
             "label": "Calendário escolar na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/educacao/calendario-escolar-na-espanha/index.html",
+            "url": "espanha/educacao/calendario-escolar-na-espanha/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/educacao/index.html"
+        ]
       },
       {
         "label": "Finanças",
-        "url": "",
+        "url": "espanha/financas/index.html",
         "children": [
           {
             "label": "Custo de vida na Espanha",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/financas/custo-de-vida/index.html"
+            "url": "espanha/financas/custo-de-vida/index.html",
+            "children": []
           },
           {
             "label": "Abrir conta bancária",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/financas/conta-bancaria/index.html"
+            "url": "espanha/financas/conta-bancaria/index.html",
+            "children": []
           },
           {
             "label": "Impostos na Espanha",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/financas/impostos/index.html"
+            "url": "espanha/financas/impostos/index.html",
+            "children": []
           },
           {
             "label": "Enviar dinheiro",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/financas/enviar-dinheiro/index.html"
+            "url": "espanha/financas/enviar-dinheiro/index.html",
+            "children": []
           },
           {
             "label": "Planeamento financeiro mensal",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/financas/planejamento-mensal/index.html"
+            "url": "espanha/financas/planejamento-mensal/index.html",
+            "children": []
           },
           {
             "label": "Declaração de renda na Espanha (IRPF)",
-            "url": "",
-            "plannedUrl": "espanha/financas/declaracao-de-renda-na-espanha-irpf/index.html",
+            "url": "espanha/financas/declaracao-de-renda-na-espanha-irpf/index.html",
             "children": []
           },
           {
             "label": "Residência fiscal na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/financas/residencia-fiscal-na-espanha/index.html",
+            "url": "espanha/financas/residencia-fiscal-na-espanha/index.html",
             "children": []
           },
           {
             "label": "Trabalho autônomo: impostos e contribuições",
-            "url": "",
-            "plannedUrl": "espanha/financas/trabalho-autonomo-impostos-e-contribuicoes/index.html",
+            "url": "espanha/financas/trabalho-autonomo-impostos-e-contribuicoes/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/financas/index.html"
+        ]
       },
       {
         "label": "Mobilidade",
-        "url": "",
+        "url": "espanha/mobilidade/index.html",
         "children": [
           {
             "label": "Transportes públicos",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/mobilidade/transporte-publico/index.html"
+            "url": "espanha/mobilidade/transporte-publico/index.html",
+            "children": []
           },
           {
             "label": "Carta de condução",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/mobilidade/carteira-de-motorista/index.html"
+            "url": "espanha/mobilidade/carteira-de-motorista/index.html",
+            "children": []
           },
           {
             "label": "Conduzir na Espanha",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/mobilidade/dirigir-na-espanha/index.html"
+            "url": "espanha/mobilidade/dirigir-na-espanha/index.html",
+            "children": []
           },
           {
             "label": "Comprar carro",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/mobilidade/comprar-carro/index.html"
+            "url": "espanha/mobilidade/comprar-carro/index.html",
+            "children": []
           },
           {
             "label": "Transporte entre cidades",
-            "url": "",
-            "plannedUrl": "espanha/mobilidade/transporte-entre-cidades/index.html",
+            "url": "espanha/mobilidade/transporte-entre-cidades/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/mobilidade/index.html"
+        ]
       },
       {
         "label": "Cidadania",
-        "url": "",
+        "url": "espanha/cidadania/index.html",
         "children": [
           {
             "label": "Nacionalidade espanhola",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/cidadania/nacionalidade-espanhola/index.html"
+            "url": "espanha/cidadania/nacionalidade-espanhola/index.html",
+            "children": []
           },
           {
             "label": "Nacionalidade para brasileiros",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/cidadania/nacionalidade-para-brasileiros/index.html"
+            "url": "espanha/cidadania/nacionalidade-para-brasileiros/index.html",
+            "children": []
           },
           {
             "label": "Nacionalidade por residência",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/cidadania/nacionalidade-por-residencia/index.html"
+            "url": "espanha/cidadania/nacionalidade-por-residencia/index.html",
+            "children": []
           },
           {
             "label": "Documentos para a nacionalidade",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/cidadania/documentos-para-nacionalidade/index.html"
+            "url": "espanha/cidadania/documentos-para-nacionalidade/index.html",
+            "children": []
           },
           {
             "label": "Nacionalidade espanhola por casamento",
-            "url": "",
-            "plannedUrl": "espanha/cidadania/nacionalidade-espanhola-por-casamento/index.html",
+            "url": "espanha/cidadania/nacionalidade-espanhola-por-casamento/index.html",
             "children": []
           },
           {
             "label": "Dupla nacionalidade Brasil–Espanha",
-            "url": "",
-            "plannedUrl": "espanha/cidadania/dupla-nacionalidade-brasil-espanha/index.html",
+            "url": "espanha/cidadania/dupla-nacionalidade-brasil-espanha/index.html",
             "children": []
           },
           {
             "label": "Provas CCSE e DELE",
-            "url": "",
-            "plannedUrl": "espanha/cidadania/provas-ccse-e-dele/index.html",
+            "url": "espanha/cidadania/provas-ccse-e-dele/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/cidadania/index.html"
+        ]
       },
       {
         "label": "Família",
-        "url": "",
+        "url": "espanha/familia/index.html",
         "children": [
           {
             "label": "Reagrupamento familiar na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/familia/reagrupamento-familiar-na-espanha/index.html",
+            "url": "espanha/familia/reagrupamento-familiar-na-espanha/index.html",
             "children": []
           },
           {
             "label": "Levar filhos para a Espanha",
-            "url": "",
-            "plannedUrl": "espanha/familia/levar-filhos-para-espanha/index.html",
+            "url": "espanha/familia/levar-filhos-para-espanha/index.html",
             "children": []
           },
           {
             "label": "Residência para cônjuge",
-            "url": "",
-            "plannedUrl": "espanha/familia/residencia-para-conjuge/index.html",
+            "url": "espanha/familia/residencia-para-conjuge/index.html",
             "children": []
           },
           {
             "label": "Filhos nascidos na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/familia/filhos-nascidos-na-espanha/index.html",
+            "url": "espanha/familia/filhos-nascidos-na-espanha/index.html",
             "children": []
           },
           {
             "label": "Documentos para dependentes",
-            "url": "",
-            "plannedUrl": "espanha/familia/documentos-para-dependentes/index.html",
+            "url": "espanha/familia/documentos-para-dependentes/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/familia/index.html"
+        ]
       },
       {
         "label": "Comunidade",
-        "url": "",
+        "url": "espanha/comunidade/index.html",
         "children": [
           {
             "label": "Brasileiros na Espanha",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/comunidade/brasileiros-na-espanha/index.html"
+            "url": "espanha/comunidade/brasileiros-na-espanha/index.html",
+            "children": []
           },
           {
             "label": "Adaptação cultural",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/comunidade/adaptacao-cultural/index.html"
+            "url": "espanha/comunidade/adaptacao-cultural/index.html",
+            "children": []
           },
           {
             "label": "Aprender espanhol",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/comunidade/aprender-espanhol/index.html"
+            "url": "espanha/comunidade/aprender-espanhol/index.html",
+            "children": []
           },
           {
             "label": "Telefones e serviços úteis",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/comunidade/telefones-e-servicos-uteis/index.html"
+            "url": "espanha/comunidade/telefones-e-servicos-uteis/index.html",
+            "children": []
           },
           {
             "label": "Consulados brasileiros na Espanha",
-            "url": "",
-            "plannedUrl": "espanha/comunidade/consulados-brasileiros-na-espanha/index.html",
+            "url": "espanha/comunidade/consulados-brasileiros-na-espanha/index.html",
             "children": []
           }
-        ],
-        "plannedUrl": "espanha/comunidade/index.html"
+        ]
       },
       {
         "label": "Turismo",
-        "url": "",
+        "url": "espanha/turismo/index.html",
         "children": [
           {
             "label": "Entrada como turista",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/turismo/entrada-como-turista/index.html"
+            "url": "espanha/turismo/entrada-como-turista/index.html",
+            "children": []
           },
           {
             "label": "Tempo de permanência",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/turismo/tempo-de-permanencia/index.html"
+            "url": "espanha/turismo/tempo-de-permanencia/index.html",
+            "children": []
           },
           {
             "label": "Seguro de viagem",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/turismo/seguro-viagem/index.html"
+            "url": "espanha/turismo/seguro-viagem/index.html",
+            "children": []
           },
           {
             "label": "O que o turista não pode fazer",
-            "url": "",
-            "children": [],
-            "plannedUrl": "espanha/turismo/o-que-turista-nao-pode-fazer/index.html"
+            "url": "espanha/turismo/o-que-turista-nao-pode-fazer/index.html",
+            "children": []
           }
-        ],
-        "plannedUrl": "espanha/turismo/index.html"
+        ]
       }
     ]
   },

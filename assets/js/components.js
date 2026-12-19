@@ -122,7 +122,7 @@
 
       overviewItem.append(
         createLink(
-          "Visão geral de " + item.label,
+          (item.url.startsWith("espanha/") ? "Todos os guias de " : "Visão geral de ") + item.label,
           item.url,
           "menu-link menu-overview-link"
         )
@@ -380,7 +380,7 @@
         return normalizedChild.url === country.url;
       });
 
-      if (!hasCountryOverview && country.url && country.label !== "Portugal") {
+      if (!hasCountryOverview && country.url && country.label !== "Portugal" && country.label !== "Espanha") {
         const overviewItem = createElement(
           "li",
           "menu-item menu-overview-item"
