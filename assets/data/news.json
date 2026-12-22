@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-22",
   "items": [
+    {
+      "id": "aima-certidao-contagem-tempo-residencia-online",
+      "url": "news/portugal/aima-certidao-contagem-tempo-residencia-online.html",
+      "title": "AIMA: certidão de tempo de residência passa a ser pedida exclusivamente online",
+      "subtitle": "Serviço permite pedir a certidão em nome próprio ou de filhos menores e descarregar o documento após análise.",
+      "excerpt": "A certidão de contagem do tempo de residência já tem um portal próprio. Veja o que preparar e como obter o documento digital após análise.",
+      "category": "Documentação e imigração",
+      "country": "Portugal",
+      "image": "imagens/news-carteira-identidade-digital-app-gov.webp",
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "order": 0,
+      "status": "published"
+    },
     {
       "id": "plano-integracao-imigrantes-residencia-digital",
       "url": "news/portugal/plano-integracao-imigrantes-residencia-digital.html",
