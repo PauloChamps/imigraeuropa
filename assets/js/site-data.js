@@ -1695,6 +1695,11 @@ window.IMIGRA_EUROPA = {
             "children": []
           },
           {
+            "label": "Vagas atualizadas",
+            "url": "espanha/trabalho/vagas-de-emprego/index.html",
+            "children": []
+          },
+          {
             "label": "Vagas de emprego na Espanha",
             "url": "espanha/trabalho/vagas-de-emprego-na-espanha/index.html",
             "children": []
@@ -2843,6 +2848,11 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Salários e contratos",
             "url": "italia/trabalho/salarios-e-contratos/index.html",
+            "children": []
+          },
+          {
+            "label": "Vagas atualizadas",
+            "url": "italia/trabalho/vagas-de-emprego/index.html",
             "children": []
           },
           {
