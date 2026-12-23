@@ -2018,6 +2018,26 @@ window.IMIGRA_EUROPA = {
             "label": "Escolher a cidade",
             "url": "italia/antes-de-imigrar/escolher-cidade/index.html",
             "children": []
+          },
+          {
+            "label": "Checklist da mudança",
+            "url": "italia/antes-de-imigrar/checklist-mudanca-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Levar animais",
+            "url": "italia/antes-de-imigrar/levar-animais-para-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Erros comuns",
+            "url": "italia/antes-de-imigrar/erros-comuns-ao-imigrar/index.html",
+            "children": []
+          },
+          {
+            "label": "Aprender italiano antes",
+            "url": "italia/antes-de-imigrar/aprender-italiano-antes/index.html",
+            "children": []
           }
         ]
       },
@@ -2044,6 +2064,26 @@ window.IMIGRA_EUROPA = {
             "label": "Documentos",
             "url": "italia/cidadania/documentos-cidadania-italiana/index.html",
             "children": []
+          },
+          {
+            "label": "Via materna judicial",
+            "url": "italia/cidadania/processo-judicial-via-materna/index.html",
+            "children": []
+          },
+          {
+            "label": "Cidadania de filhos menores",
+            "url": "italia/cidadania/cidadania-filhos-menores/index.html",
+            "children": []
+          },
+          {
+            "label": "Perda e recuperação",
+            "url": "italia/cidadania/perda-e-recuperacao-cidadania/index.html",
+            "children": []
+          },
+          {
+            "label": "Passaporte e AIRE",
+            "url": "italia/cidadania/passaporte-italiano-e-aire/index.html",
+            "children": []
           }
         ]
       },
@@ -2069,6 +2109,46 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Tessera sanitaria",
             "url": "italia/documentacao/tessera-sanitaria/index.html",
+            "children": []
+          },
+          {
+            "label": "SPID",
+            "url": "italia/documentacao/spid-identidade-digital/index.html",
+            "children": []
+          },
+          {
+            "label": "PEC",
+            "url": "italia/documentacao/pec-email-certificado/index.html",
+            "children": []
+          },
+          {
+            "label": "Marca da bollo",
+            "url": "italia/documentacao/marca-da-bollo/index.html",
+            "children": []
+          },
+          {
+            "label": "Apostila e tradução",
+            "url": "italia/documentacao/apostila-e-traducao-juramentada/index.html",
+            "children": []
+          },
+          {
+            "label": "Antecedentes criminais",
+            "url": "italia/documentacao/antecedentes-criminais/index.html",
+            "children": []
+          },
+          {
+            "label": "Dichiarazione di ospitalità",
+            "url": "italia/documentacao/dichiarazione-di-ospitalita/index.html",
+            "children": []
+          },
+          {
+            "label": "Codice fiscale dos filhos",
+            "url": "italia/documentacao/codice-fiscale-para-filhos/index.html",
+            "children": []
+          },
+          {
+            "label": "Registro consular e AIRE",
+            "url": "italia/documentacao/registro-consular-aire/index.html",
             "children": []
           }
         ]
@@ -2101,6 +2181,16 @@ window.IMIGRA_EUROPA = {
             "label": "Reagrupamento familiar",
             "url": "italia/vistos/reagrupamento-familiar/index.html",
             "children": []
+          },
+          {
+            "label": "Visto para aposentados",
+            "url": "italia/vistos/visto-para-aposentados/index.html",
+            "children": []
+          },
+          {
+            "label": "Visto de investidor",
+            "url": "italia/vistos/visto-de-investidor-golden-visa/index.html",
+            "children": []
           }
         ]
       },
@@ -2116,6 +2206,46 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Salários e contratos",
             "url": "italia/trabalho/salarios-e-contratos/index.html",
+            "children": []
+          },
+          {
+            "label": "Áreas com vagas",
+            "url": "italia/trabalho/areas-com-vagas-na-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Tipos de contrato",
+            "url": "italia/trabalho/tipos-de-contrato-de-trabalho/index.html",
+            "children": []
+          },
+          {
+            "label": "Partita IVA",
+            "url": "italia/trabalho/partita-iva-autonomo/index.html",
+            "children": []
+          },
+          {
+            "label": "Reconhecimento de diploma",
+            "url": "italia/trabalho/reconhecimento-de-diploma/index.html",
+            "children": []
+          },
+          {
+            "label": "Currículo italiano",
+            "url": "italia/trabalho/curriculo-italiano/index.html",
+            "children": []
+          },
+          {
+            "label": "Salário por profissão",
+            "url": "italia/trabalho/salario-por-profissao/index.html",
+            "children": []
+          },
+          {
+            "label": "Direitos do trabalhador",
+            "url": "italia/trabalho/direitos-do-trabalhador/index.html",
+            "children": []
+          },
+          {
+            "label": "INPS e contribuições",
+            "url": "italia/trabalho/inps-contribuicoes/index.html",
             "children": []
           }
         ]
@@ -2138,6 +2268,66 @@ window.IMIGRA_EUROPA = {
             "label": "Custo de vida",
             "url": "italia/moradia/custo-de-vida/index.html",
             "children": []
+          },
+          {
+            "label": "Comprar casa",
+            "url": "italia/moradia/comprar-casa-na-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Contratos 4+4 e 3+2",
+            "url": "italia/moradia/contratos-de-aluguel-4-4-e-3-2/index.html",
+            "children": []
+          },
+          {
+            "label": "Caução e garantias",
+            "url": "italia/moradia/caucao-e-garantias/index.html",
+            "children": []
+          },
+          {
+            "label": "Contas e utilidades",
+            "url": "italia/moradia/contas-e-utilidades/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Milão",
+            "url": "italia/moradia/morar-em-milao/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Roma",
+            "url": "italia/moradia/morar-em-roma/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Turim",
+            "url": "italia/moradia/morar-em-turim/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Bolonha",
+            "url": "italia/moradia/morar-em-bolonha/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Nápoles",
+            "url": "italia/moradia/morar-em-napoles/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Florença",
+            "url": "italia/moradia/morar-em-florenca/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Verona",
+            "url": "italia/moradia/morar-em-verona/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Gênova",
+            "url": "italia/moradia/morar-em-genova/index.html",
+            "children": []
           }
         ]
       },
@@ -2148,6 +2338,31 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Sistema de saúde (SSN)",
             "url": "italia/saude/sistema-de-saude-ssn/index.html",
+            "children": []
+          },
+          {
+            "label": "Médico de família",
+            "url": "italia/saude/medico-de-familia/index.html",
+            "children": []
+          },
+          {
+            "label": "Urgências e pronto-socorro",
+            "url": "italia/saude/urgencias-pronto-socorro/index.html",
+            "children": []
+          },
+          {
+            "label": "Gravidez e parto",
+            "url": "italia/saude/gravidez-e-parto/index.html",
+            "children": []
+          },
+          {
+            "label": "Saúde mental",
+            "url": "italia/saude/saude-mental/index.html",
+            "children": []
+          },
+          {
+            "label": "Farmácias e medicamentos",
+            "url": "italia/saude/farmacias-e-medicamentos/index.html",
             "children": []
           }
         ]
@@ -2165,6 +2380,36 @@ window.IMIGRA_EUROPA = {
             "label": "Impostos e impatriados",
             "url": "italia/financas/impostos-regime-impatriados/index.html",
             "children": []
+          },
+          {
+            "label": "Faixas do IRPEF",
+            "url": "italia/financas/irpef-faixas-de-imposto/index.html",
+            "children": []
+          },
+          {
+            "label": "Impatriados detalhado",
+            "url": "italia/financas/regime-impatriados-detalhado/index.html",
+            "children": []
+          },
+          {
+            "label": "Flat tax novos residentes",
+            "url": "italia/financas/flat-tax-novos-residentes/index.html",
+            "children": []
+          },
+          {
+            "label": "Pensão e aposentadoria",
+            "url": "italia/financas/pensao-e-aposentadoria/index.html",
+            "children": []
+          },
+          {
+            "label": "Enviar dinheiro",
+            "url": "italia/financas/enviar-dinheiro-brasil-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Declaração 730",
+            "url": "italia/financas/declaracao-de-impostos-730/index.html",
+            "children": []
           }
         ]
       },
@@ -2176,6 +2421,31 @@ window.IMIGRA_EUROPA = {
             "label": "Escolas e universidades",
             "url": "italia/educacao/escolas-e-universidades/index.html",
             "children": []
+          },
+          {
+            "label": "Matrícula escolar",
+            "url": "italia/educacao/matricula-escola-publica/index.html",
+            "children": []
+          },
+          {
+            "label": "Universidade, taxas e bolsas",
+            "url": "italia/educacao/universidade-taxas-e-bolsas/index.html",
+            "children": []
+          },
+          {
+            "label": "Cursos de italiano CPIA",
+            "url": "italia/educacao/cursos-italiano-gratuitos-cpia/index.html",
+            "children": []
+          },
+          {
+            "label": "Creche e educação infantil",
+            "url": "italia/educacao/creche-e-educacao-infantil/index.html",
+            "children": []
+          },
+          {
+            "label": "Reconhecimento de títulos",
+            "url": "italia/educacao/reconhecimento-titulos-estudo/index.html",
+            "children": []
           }
         ]
       },
@@ -2186,6 +2456,26 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Carta de condução",
             "url": "italia/mobilidade/carta-de-conducao/index.html",
+            "children": []
+          },
+          {
+            "label": "Converter a CNH",
+            "url": "italia/mobilidade/converter-carta-brasileira/index.html",
+            "children": []
+          },
+          {
+            "label": "Comprar carro",
+            "url": "italia/mobilidade/comprar-carro-na-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Transporte público",
+            "url": "italia/mobilidade/transporte-publico-passes/index.html",
+            "children": []
+          },
+          {
+            "label": "Trens na Itália",
+            "url": "italia/mobilidade/trens-na-italia/index.html",
             "children": []
           }
         ]
@@ -2207,6 +2497,135 @@ window.IMIGRA_EUROPA = {
           {
             "label": "Aprender italiano",
             "url": "italia/comunidade/aprender-italiano/index.html",
+            "children": []
+          },
+          {
+            "label": "Associações brasileiras",
+            "url": "italia/comunidade/associacoes-brasileiras/index.html",
+            "children": []
+          },
+          {
+            "label": "Igrejas e comunidades",
+            "url": "italia/comunidade/igrejas-e-comunidades/index.html",
+            "children": []
+          },
+          {
+            "label": "Telefones úteis",
+            "url": "italia/comunidade/telefones-uteis-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Adaptação cultural",
+            "url": "italia/comunidade/adaptacao-cultural/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Família",
+        "url": "italia/familia/index.html",
+        "children": [
+          {
+            "label": "Reagrupamento detalhado",
+            "url": "italia/familia/reagrupamento-familiar-detalhado/index.html",
+            "children": []
+          },
+          {
+            "label": "Filhos nascidos na Itália",
+            "url": "italia/familia/filhos-nascidos-na-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Casamento na Itália",
+            "url": "italia/familia/casamento-na-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "União civil e divórcio",
+            "url": "italia/familia/uniao-civil-e-divorcio/index.html",
+            "children": []
+          },
+          {
+            "label": "Assegno unico",
+            "url": "italia/familia/dependentes-e-assegno-unico/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Turismo",
+        "url": "italia/turismo/index.html",
+        "children": [
+          {
+            "label": "Entrar como turista",
+            "url": "italia/turismo/entrar-como-turista/index.html",
+            "children": []
+          },
+          {
+            "label": "Carta convite",
+            "url": "italia/turismo/carta-convite/index.html",
+            "children": []
+          },
+          {
+            "label": "Seguro viagem",
+            "url": "italia/turismo/seguro-viagem/index.html",
+            "children": []
+          },
+          {
+            "label": "Cidades turísticas",
+            "url": "italia/turismo/cidades-turisticas/index.html",
+            "children": []
+          },
+          {
+            "label": "Roteiro de 7 dias",
+            "url": "italia/turismo/roteiro-7-dias-italia/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Residência",
+        "url": "italia/residencia/index.html",
+        "children": [
+          {
+            "label": "Permesso longa duração UE",
+            "url": "italia/residencia/permesso-longa-duracao-ue/index.html",
+            "children": []
+          },
+          {
+            "label": "Renovação do permesso",
+            "url": "italia/residencia/renovacao-do-permesso/index.html",
+            "children": []
+          },
+          {
+            "label": "Conversão do permesso",
+            "url": "italia/residencia/conversao-do-permesso/index.html",
+            "children": []
+          },
+          {
+            "label": "Ausência prolongada",
+            "url": "italia/residencia/ausencia-prolongada/index.html",
+            "children": []
+          },
+          {
+            "label": "Residência permanente UE",
+            "url": "italia/residencia/residencia-permanente-cidadaos-ue/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Ferramentas",
+        "url": "italia/ferramentas/index.html",
+        "children": [
+          {
+            "label": "Calculadora de custo de vida",
+            "url": "italia/ferramentas/calculadora-custo-de-vida/index.html",
+            "children": []
+          },
+          {
+            "label": "Calculadora de salário líquido",
+            "url": "italia/ferramentas/calculadora-salario-liquido/index.html",
             "children": []
           }
         ]
