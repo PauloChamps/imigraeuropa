@@ -725,6 +725,36 @@ window.IMIGRA_EUROPA = {
             "url": "portugal/moradia/melhores-cidades-zonas-para-morar-portugal/index.html",
             "children": []
           },
+            {
+              "label": "Morar em Lisboa",
+              "url": "portugal/moradia/morar-em-lisboa/index.html",
+              "children": []
+            },
+            {
+              "label": "Morar no Porto",
+              "url": "portugal/moradia/morar-no-porto/index.html",
+              "children": []
+            },
+            {
+              "label": "Morar em Braga",
+              "url": "portugal/moradia/morar-em-braga/index.html",
+              "children": []
+            },
+            {
+              "label": "Morar em Coimbra",
+              "url": "portugal/moradia/morar-em-coimbra/index.html",
+              "children": []
+            },
+            {
+              "label": "Morar em Faro e Algarve",
+              "url": "portugal/moradia/morar-em-faro-algarve/index.html",
+              "children": []
+            },
+            {
+              "label": "Morar em Aveiro",
+              "url": "portugal/moradia/morar-em-aveiro/index.html",
+              "children": []
+            },
           {
             "label": "Moradia temporaria Portugal",
             "url": "portugal/moradia/moradia-temporaria-portugal/index.html",
@@ -1268,6 +1298,32 @@ window.IMIGRA_EUROPA = {
           }
         ]
       },
+        {
+          "label": "Ferramentas",
+          "url": "portugal/ferramentas/index.html",
+          "children": [
+            {
+              "label": "Salário líquido",
+              "url": "portugal/ferramentas/calculadora-salario-liquido/index.html",
+              "children": []
+            },
+            {
+              "label": "Custo de vida",
+              "url": "portugal/ferramentas/calculadora-custo-de-vida/index.html",
+              "children": []
+            },
+            {
+              "label": "Meios de subsistência",
+              "url": "portugal/ferramentas/simulador-meios-subsistencia-vistos/index.html",
+              "children": []
+            },
+            {
+              "label": "Dias Schengen",
+              "url": "portugal/ferramentas/contagem-dias-schengen/index.html",
+              "children": []
+            }
+          ]
+        },
       {
         "label": "Extras",
         "url": "portugal/Extras/index.html",
