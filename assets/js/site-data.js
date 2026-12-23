@@ -1989,7 +1989,588 @@ window.IMIGRA_EUROPA = {
   {
     "label": "França",
     "url": "franca/index.html",
-    "children": []
+    "children": [
+      {
+        "label": "Antes de imigrar",
+        "url": "franca/antes-de-imigrar/index.html",
+        "children": [
+          {
+            "label": "Morar legalmente",
+            "url": "franca/antes-de-imigrar/morar-na-franca-legalmente/index.html",
+            "children": []
+          },
+          {
+            "label": "Custo da mudança",
+            "url": "franca/antes-de-imigrar/custo-da-mudanca-brasil-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Quanto dinheiro levar",
+            "url": "franca/antes-de-imigrar/quanto-dinheiro-levar/index.html",
+            "children": []
+          },
+          {
+            "label": "Escolher a cidade",
+            "url": "franca/antes-de-imigrar/escolher-cidade-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Documentos antes da viagem",
+            "url": "franca/antes-de-imigrar/documentos-antes-da-viagem/index.html",
+            "children": []
+          },
+          {
+            "label": "Erros comuns",
+            "url": "franca/antes-de-imigrar/erros-comuns-ao-imigrar/index.html",
+            "children": []
+          },
+          {
+            "label": "Aprender francês",
+            "url": "franca/antes-de-imigrar/aprender-frances-antes/index.html",
+            "children": []
+          },
+          {
+            "label": "Primeiros passos",
+            "url": "franca/antes-de-imigrar/primeiros-passos-ao-chegar/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Cidadania",
+        "url": "franca/cidadania/index.html",
+        "children": [
+          {
+            "label": "Naturalização",
+            "url": "franca/cidadania/naturalizacao-francesa/index.html",
+            "children": []
+          },
+          {
+            "label": "Por casamento",
+            "url": "franca/cidadania/cidadania-por-casamento/index.html",
+            "children": []
+          },
+          {
+            "label": "Por descendência",
+            "url": "franca/cidadania/cidadania-por-descendencia/index.html",
+            "children": []
+          },
+          {
+            "label": "Exame cívico e B2",
+            "url": "franca/cidadania/exame-civico-e-nivel-b2/index.html",
+            "children": []
+          },
+          {
+            "label": "Dupla nacionalidade",
+            "url": "franca/cidadania/dupla-nacionalidade-brasil-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Cidadania para filhos",
+            "url": "franca/cidadania/cidadania-para-filhos/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Documentação",
+        "url": "franca/documentacao/index.html",
+        "children": [
+          {
+            "label": "Titre de séjour",
+            "url": "franca/documentacao/titre-de-sejour/index.html",
+            "children": []
+          },
+          {
+            "label": "Validar o VLS-TS",
+            "url": "franca/documentacao/validar-vls-ts-ofii-anef/index.html",
+            "children": []
+          },
+          {
+            "label": "Seguridade social",
+            "url": "franca/documentacao/numero-seguranca-social/index.html",
+            "children": []
+          },
+          {
+            "label": "Carte Vitale",
+            "url": "franca/documentacao/carte-vitale/index.html",
+            "children": []
+          },
+          {
+            "label": "Comprovante de endereço",
+            "url": "franca/documentacao/justificatif-de-domicile/index.html",
+            "children": []
+          },
+          {
+            "label": "Apostila e tradução",
+            "url": "franca/documentacao/apostila-e-traducao-juramentada/index.html",
+            "children": []
+          },
+          {
+            "label": "Antecedentes criminais",
+            "url": "franca/documentacao/antecedentes-criminais/index.html",
+            "children": []
+          },
+          {
+            "label": "FranceConnect",
+            "url": "franca/documentacao/franceconnect-e-servicos-online/index.html",
+            "children": []
+          },
+          {
+            "label": "Renovar o titre",
+            "url": "franca/documentacao/renovar-titre-de-sejour/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Vistos",
+        "url": "franca/vistos/index.html",
+        "children": [
+          {
+            "label": "Passeport talent",
+            "url": "franca/vistos/passeport-talent/index.html",
+            "children": []
+          },
+          {
+            "label": "Carte bleue européenne",
+            "url": "franca/vistos/carte-bleue-europeenne/index.html",
+            "children": []
+          },
+          {
+            "label": "Trabalho assalariado",
+            "url": "franca/vistos/visto-trabalho-assalariado/index.html",
+            "children": []
+          },
+          {
+            "label": "Visitante / aposentado",
+            "url": "franca/vistos/visto-visitante-aposentado/index.html",
+            "children": []
+          },
+          {
+            "label": "Visto de estudante",
+            "url": "franca/vistos/visto-de-estudante/index.html",
+            "children": []
+          },
+          {
+            "label": "Empreendedor",
+            "url": "franca/vistos/visto-empreendedor/index.html",
+            "children": []
+          },
+          {
+            "label": "Reagrupamento familiar",
+            "url": "franca/vistos/visto-reagrupamento-familiar/index.html",
+            "children": []
+          },
+          {
+            "label": "Trabalho remoto",
+            "url": "franca/vistos/trabalho-remoto-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Au pair e férias-trabalho",
+            "url": "franca/vistos/visto-au-pair-e-ferias-trabalho/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Residência",
+        "url": "franca/residencia/index.html",
+        "children": [
+          {
+            "label": "Carte de résident (10 anos)",
+            "url": "franca/residencia/carte-de-resident-10-anos/index.html",
+            "children": []
+          },
+          {
+            "label": "Renovar titre de séjour",
+            "url": "franca/residencia/renovar-titre-de-sejour/index.html",
+            "children": []
+          },
+          {
+            "label": "Mudar de estatuto",
+            "url": "franca/residencia/mudar-de-estatuto/index.html",
+            "children": []
+          },
+          {
+            "label": "Ausência prolongada",
+            "url": "franca/residencia/ausencia-prolongada-da-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Cidadãos europeus",
+            "url": "franca/residencia/cidadaos-europeus-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Residência permanente e naturalização",
+            "url": "franca/residencia/residencia-permanente-e-naturalizacao/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Família",
+        "url": "franca/familia/index.html",
+        "children": [
+          {
+            "label": "Reagrupamento familiar",
+            "url": "franca/familia/reagrupamento-familiar-detalhado/index.html",
+            "children": []
+          },
+          {
+            "label": "Filhos nascidos na França",
+            "url": "franca/familia/filhos-nascidos-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Casar na França",
+            "url": "franca/familia/casar-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "PACS e divórcio",
+            "url": "franca/familia/uniao-civil-pacs-e-divorcio/index.html",
+            "children": []
+          },
+          {
+            "label": "Abonos e ajudas da CAF",
+            "url": "franca/familia/abonos-e-ajudas-familiares-caf/index.html",
+            "children": []
+          },
+          {
+            "label": "Trazer pais idosos",
+            "url": "franca/familia/trazer-pais-idosos/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Trabalho",
+        "url": "franca/trabalho/index.html",
+        "children": [
+          {
+            "label": "SMIC (salário mínimo)",
+            "url": "franca/trabalho/smic-salario-minimo-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Contratos CDI e CDD",
+            "url": "franca/trabalho/contratos-cdi-e-cdd/index.html",
+            "children": []
+          },
+          {
+            "label": "Auto-entrepreneur",
+            "url": "franca/trabalho/auto-entrepreneur/index.html",
+            "children": []
+          },
+          {
+            "label": "Áreas com vagas",
+            "url": "franca/trabalho/areas-com-vagas-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Salário por profissão",
+            "url": "franca/trabalho/salario-por-profissao/index.html",
+            "children": []
+          },
+          {
+            "label": "Reconhecimento de diploma",
+            "url": "franca/trabalho/reconhecimento-de-diploma/index.html",
+            "children": []
+          },
+          {
+            "label": "Currículo francês",
+            "url": "franca/trabalho/curriculo-frances/index.html",
+            "children": []
+          },
+          {
+            "label": "Direitos do trabalhador",
+            "url": "franca/trabalho/direitos-do-trabalhador/index.html",
+            "children": []
+          },
+          {
+            "label": "URSSAF e contribuições",
+            "url": "franca/trabalho/urssaf-e-contribuicoes/index.html",
+            "children": []
+          },
+          {
+            "label": "Procurar emprego",
+            "url": "franca/trabalho/procurar-emprego-na-franca/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Moradia",
+        "url": "franca/moradia/index.html",
+        "children": [
+          {
+            "label": "Alugar casa",
+            "url": "franca/moradia/alugar-casa-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Garantia Visale e fiador",
+            "url": "franca/moradia/garantia-visale-e-fiador/index.html",
+            "children": []
+          },
+          {
+            "label": "Comprar casa",
+            "url": "franca/moradia/comprar-casa-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Custo de vida",
+            "url": "franca/moradia/custo-de-vida-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Paris",
+            "url": "franca/moradia/morar-em-paris/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Lyon",
+            "url": "franca/moradia/morar-em-lyon/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Marselha",
+            "url": "franca/moradia/morar-em-marselha/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Toulouse",
+            "url": "franca/moradia/morar-em-toulouse/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Nantes",
+            "url": "franca/moradia/morar-em-nantes/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Bordéus",
+            "url": "franca/moradia/morar-em-bordeus/index.html",
+            "children": []
+          },
+          {
+            "label": "Morar em Lille",
+            "url": "franca/moradia/morar-em-lille/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Saúde",
+        "url": "franca/saude/index.html",
+        "children": [
+          {
+            "label": "Sistema de saúde e PUMA",
+            "url": "franca/saude/sistema-de-saude-frances-puma/index.html",
+            "children": []
+          },
+          {
+            "label": "Carte Vitale e mutuelle",
+            "url": "franca/saude/carte-vitale-e-mutuelle/index.html",
+            "children": []
+          },
+          {
+            "label": "Médico de família",
+            "url": "franca/saude/medico-de-familia/index.html",
+            "children": []
+          },
+          {
+            "label": "Urgências e hospitais",
+            "url": "franca/saude/urgencias-e-hospitais/index.html",
+            "children": []
+          },
+          {
+            "label": "Gravidez e parto",
+            "url": "franca/saude/gravidez-e-parto-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Farmácia e medicamentos",
+            "url": "franca/saude/farmacia-e-medicamentos/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Finanças",
+        "url": "franca/financas/index.html",
+        "children": [
+          {
+            "label": "Impostos",
+            "url": "franca/financas/impostos-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Abrir conta bancária",
+            "url": "franca/financas/abrir-conta-bancaria/index.html",
+            "children": []
+          },
+          {
+            "label": "Enviar dinheiro ao Brasil",
+            "url": "franca/financas/enviar-dinheiro-para-o-brasil/index.html",
+            "children": []
+          },
+          {
+            "label": "Aposentadoria",
+            "url": "franca/financas/aposentadoria-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Ajudas sociais e RSA",
+            "url": "franca/financas/ajudas-sociais-e-rsa/index.html",
+            "children": []
+          },
+          {
+            "label": "Custo bancário e cartão",
+            "url": "franca/financas/custo-bancario-e-cartao/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Educação",
+        "url": "franca/educacao/index.html",
+        "children": [
+          {
+            "label": "Escola pública",
+            "url": "franca/educacao/escola-publica-para-filhos/index.html",
+            "children": []
+          },
+          {
+            "label": "Universidade e Campus France",
+            "url": "franca/educacao/universidade-campus-france/index.html",
+            "children": []
+          },
+          {
+            "label": "Francês do OFII",
+            "url": "franca/educacao/cursos-de-frances-ofii/index.html",
+            "children": []
+          },
+          {
+            "label": "Creche e infantil",
+            "url": "franca/educacao/creche-e-educacao-infantil/index.html",
+            "children": []
+          },
+          {
+            "label": "Bolsas de estudo",
+            "url": "franca/educacao/bolsas-de-estudo/index.html",
+            "children": []
+          },
+          {
+            "label": "Reconhecimento de diplomas",
+            "url": "franca/educacao/reconhecimento-de-estudos/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Mobilidade",
+        "url": "franca/mobilidade/index.html",
+        "children": [
+          {
+            "label": "Trocar carta de condução",
+            "url": "franca/mobilidade/trocar-carta-de-conducao-brasileira/index.html",
+            "children": []
+          },
+          {
+            "label": "Comprar carro",
+            "url": "franca/mobilidade/comprar-carro-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Transporte público",
+            "url": "franca/mobilidade/transporte-publico-passes/index.html",
+            "children": []
+          },
+          {
+            "label": "Trens e TGV",
+            "url": "franca/mobilidade/trens-tgv-e-viagens/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Turismo",
+        "url": "franca/turismo/index.html",
+        "children": [
+          {
+            "label": "Entrar como turista",
+            "url": "franca/turismo/entrar-como-turista/index.html",
+            "children": []
+          },
+          {
+            "label": "Carta-convite",
+            "url": "franca/turismo/attestation-d-accueil-carta-convite/index.html",
+            "children": []
+          },
+          {
+            "label": "Seguro-viagem",
+            "url": "franca/turismo/seguro-viagem/index.html",
+            "children": []
+          },
+          {
+            "label": "Cidades e roteiro",
+            "url": "franca/turismo/cidades-para-visitar-roteiro/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Comunidade",
+        "url": "franca/comunidade/index.html",
+        "children": [
+          {
+            "label": "Brasileiros na França",
+            "url": "franca/comunidade/brasileiros-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Consulados brasileiros",
+            "url": "franca/comunidade/consulados-brasileiros/index.html",
+            "children": []
+          },
+          {
+            "label": "Telefones úteis",
+            "url": "franca/comunidade/telefones-uteis-na-franca/index.html",
+            "children": []
+          },
+          {
+            "label": "Adaptação cultural",
+            "url": "franca/comunidade/adaptacao-cultural/index.html",
+            "children": []
+          },
+          {
+            "label": "Aprender francês",
+            "url": "franca/comunidade/aprender-frances/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Ferramentas",
+        "url": "franca/ferramentas/index.html",
+        "children": [
+          {
+            "label": "Calculadora de custo de vida",
+            "url": "franca/ferramentas/calculadora-custo-de-vida/index.html",
+            "children": []
+          },
+          {
+            "label": "Calculadora de salário líquido",
+            "url": "franca/ferramentas/calculadora-salario-liquido/index.html",
+            "children": []
+          }
+        ]
+      }
+    ]
   },
   {
     "label": "Itália",
