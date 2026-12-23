@@ -122,7 +122,7 @@
 
       overviewItem.append(
         createLink(
-          (item.url.startsWith("espanha/") ? "Todos os guias de " : "Visão geral de ") + item.label,
+          "Todos os guias de " + item.label,
           item.url,
           "menu-link menu-overview-link"
         )
@@ -390,7 +390,7 @@
 
         overviewItem.append(
           createLink(
-            "Visão geral",
+            "Página principal",
             country.url,
             "menu-link menu-overview-link"
           )
