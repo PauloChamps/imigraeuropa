@@ -1994,7 +1994,224 @@ window.IMIGRA_EUROPA = {
   {
     "label": "Itália",
     "url": "italia/index.html",
-    "children": []
+    "children": [
+      {
+        "label": "Antes de imigrar",
+        "url": "italia/antes-de-imigrar/index.html",
+        "children": [
+          {
+            "label": "Morar legalmente",
+            "url": "italia/antes-de-imigrar/morar-na-italia-legalmente/index.html",
+            "children": []
+          },
+          {
+            "label": "Custo da mudança",
+            "url": "italia/antes-de-imigrar/custo-da-mudanca-brasil-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Quanto dinheiro levar",
+            "url": "italia/antes-de-imigrar/quanto-dinheiro-levar/index.html",
+            "children": []
+          },
+          {
+            "label": "Escolher a cidade",
+            "url": "italia/antes-de-imigrar/escolher-cidade/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Cidadania",
+        "url": "italia/cidadania/index.html",
+        "children": [
+          {
+            "label": "Por descendência",
+            "url": "italia/cidadania/cidadania-italiana-por-descendencia/index.html",
+            "children": []
+          },
+          {
+            "label": "Por casamento",
+            "url": "italia/cidadania/cidadania-por-casamento/index.html",
+            "children": []
+          },
+          {
+            "label": "Por residência",
+            "url": "italia/cidadania/cidadania-por-residencia/index.html",
+            "children": []
+          },
+          {
+            "label": "Documentos",
+            "url": "italia/cidadania/documentos-cidadania-italiana/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Documentação",
+        "url": "italia/documentacao/index.html",
+        "children": [
+          {
+            "label": "Codice fiscale",
+            "url": "italia/documentacao/codice-fiscale/index.html",
+            "children": []
+          },
+          {
+            "label": "Permesso di soggiorno",
+            "url": "italia/documentacao/permesso-di-soggiorno/index.html",
+            "children": []
+          },
+          {
+            "label": "Residência e CIE",
+            "url": "italia/documentacao/residencia-anagrafe-carta-identidade/index.html",
+            "children": []
+          },
+          {
+            "label": "Tessera sanitaria",
+            "url": "italia/documentacao/tessera-sanitaria/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Vistos",
+        "url": "italia/vistos/index.html",
+        "children": [
+          {
+            "label": "Residência eletiva",
+            "url": "italia/vistos/visto-residencia-eletiva/index.html",
+            "children": []
+          },
+          {
+            "label": "Nômade digital",
+            "url": "italia/vistos/visto-nomade-digital/index.html",
+            "children": []
+          },
+          {
+            "label": "Decreto Flussi",
+            "url": "italia/vistos/visto-trabalho-decreto-flussi/index.html",
+            "children": []
+          },
+          {
+            "label": "Visto de estudo",
+            "url": "italia/vistos/visto-de-estudo/index.html",
+            "children": []
+          },
+          {
+            "label": "Reagrupamento familiar",
+            "url": "italia/vistos/reagrupamento-familiar/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Trabalho",
+        "url": "italia/trabalho/index.html",
+        "children": [
+          {
+            "label": "Procurar emprego",
+            "url": "italia/trabalho/como-procurar-emprego/index.html",
+            "children": []
+          },
+          {
+            "label": "Salários e contratos",
+            "url": "italia/trabalho/salarios-e-contratos/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Moradia",
+        "url": "italia/moradia/index.html",
+        "children": [
+          {
+            "label": "Alugar casa",
+            "url": "italia/moradia/alugar-casa/index.html",
+            "children": []
+          },
+          {
+            "label": "Melhores cidades",
+            "url": "italia/moradia/melhores-cidades/index.html",
+            "children": []
+          },
+          {
+            "label": "Custo de vida",
+            "url": "italia/moradia/custo-de-vida/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Saúde",
+        "url": "italia/saude/index.html",
+        "children": [
+          {
+            "label": "Sistema de saúde (SSN)",
+            "url": "italia/saude/sistema-de-saude-ssn/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Finanças",
+        "url": "italia/financas/index.html",
+        "children": [
+          {
+            "label": "Abrir conta bancária",
+            "url": "italia/financas/abrir-conta-bancaria/index.html",
+            "children": []
+          },
+          {
+            "label": "Impostos e impatriados",
+            "url": "italia/financas/impostos-regime-impatriados/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Educação",
+        "url": "italia/educacao/index.html",
+        "children": [
+          {
+            "label": "Escolas e universidades",
+            "url": "italia/educacao/escolas-e-universidades/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Mobilidade",
+        "url": "italia/mobilidade/index.html",
+        "children": [
+          {
+            "label": "Carta de condução",
+            "url": "italia/mobilidade/carta-de-conducao/index.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Comunidade",
+        "url": "italia/comunidade/index.html",
+        "children": [
+          {
+            "label": "Brasileiros na Itália",
+            "url": "italia/comunidade/brasileiros-na-italia/index.html",
+            "children": []
+          },
+          {
+            "label": "Consulados do Brasil",
+            "url": "italia/comunidade/consulados-do-brasil/index.html",
+            "children": []
+          },
+          {
+            "label": "Aprender italiano",
+            "url": "italia/comunidade/aprender-italiano/index.html",
+            "children": []
+          }
+        ]
+      }
+    ]
   }
 ],
 
