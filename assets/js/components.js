@@ -504,7 +504,8 @@
      */
     const socialItems = [
       { label: "YouTube", url: "https://www.youtube.com/@IMIGRAEUROPA" },
-      { label: "Instagram", url: "https://www.instagram.com/imigraeuropa.oficial/" }
+      { label: "Instagram", url: "https://www.instagram.com/imigraeuropa.oficial/" },
+      { label: "Canal no WhatsApp", url: "https://whatsapp.com/channel/0029Vb9iZiSDp2Q6Wp9e1M39" }
     ];
 
     // Preserva outras redes configuradas, sem duplicar YouTube ou Instagram.
@@ -512,8 +513,8 @@
       siteData.socials.forEach(function (item) {
         const label = String(item.label || "").toLowerCase();
         const url = String(item.url || "");
-        if (!/youtube|instagram/.test(label) &&
-            !/(?:youtube\.com|youtu\.be|instagram\.com)/i.test(url)) {
+        if (!/youtube|instagram|whatsapp/.test(label) &&
+            !/(?:youtube\.com|youtu\.be|instagram\.com|whatsapp\.com)/i.test(url)) {
           socialItems.push(item);
         }
       });
